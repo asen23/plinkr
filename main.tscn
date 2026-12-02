@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://shb2t7dkgv2h"]
+
+[ext_resource type="PackedScene" uid="uid://s504qlsvq1rd" path="res://peg.tscn" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://iv85gp1mo4s1" path="res://ball.tscn" id="2_h2yge"]
+
+[node name="Node2D" type="Node2D" unique_id=748446042]
+
+[node name="Peg" parent="." unique_id=1393600362 instance=ExtResource("1_0xm2m")]
+position = Vector2(84, 219)
+
+[node name="Ball" parent="." unique_id=1043210303 instance=ExtResource("2_h2yge")]
+position = Vector2(184, 72)
+
+[node name="Peg2" parent="." unique_id=1999131545 instance=ExtResource("1_0xm2m")]
+position = Vector2(278, 223)
+
+[node name="Peg3" parent="." unique_id=1926135316 instance=ExtResource("1_0xm2m")]
+position = Vector2(199, 326)
+
+[node name="Peg4" parent="." unique_id=1424350727 instance=ExtResource("1_0xm2m")]
+position = Vector2(80, 456)
+
+[node name="Peg5" parent="." unique_id=69576741 instance=ExtResource("1_0xm2m")]
+position = Vector2(285, 456)
