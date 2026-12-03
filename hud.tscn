@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c836bwfn4ablx"]
+
+[ext_resource type="Script" uid="uid://b2q3vt2koqlqx" path="res://hud.gd" id="1_37p78"]
+
+[node name="Control" type="Control" unique_id=294650642]
+layout_mode = 3
+anchors_preset = 0
+mouse_filter = 2
+script = ExtResource("1_37p78")
+
+[node name="MoneyLabel" type="Label" parent="." unique_id=448369333]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+offset_transform_enabled = true
+offset_transform_position = Vector2(24, 16)
