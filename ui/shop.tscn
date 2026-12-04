@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bebu2dse642tw"]
+
+[ext_resource type="Script" uid="uid://bfpbfcvsdx5j5" path="res://ui/shop.gd" id="1_foe6g"]
+[ext_resource type="PackedScene" uid="uid://2q7wr21uk2p1" path="res://ui/shop_item/extra_ball.tscn" id="2_2v8nf"]
+
+[node name="Shop" type="Control" unique_id=875271754]
+process_mode = 2
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_foe6g")
+items_to_sell = Array[PackedScene]([ExtResource("2_2v8nf")])
+
+[node name="Panel" type="Panel" parent="." unique_id=735492713]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ItemContainer" type="GridContainer" parent="Panel" unique_id=716919949]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CloseButton" type="Button" parent="Panel" unique_id=1149041731]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Close"

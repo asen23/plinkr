@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cvjj16qjbqw45" path="res://main.gd" id="1_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://c836bwfn4ablx" path="res://ui/hud.tscn" id="3_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://6iqjduqqmheq" path="res://board.tscn" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://bebu2dse642tw" path="res://ui/shop.tscn" id="3_lquwl"]
 
 [node name="Node2D" type="Node2D" unique_id=748446042]
 script = ExtResource("1_1bvp3")
@@ -11,5 +12,7 @@ script = ExtResource("1_1bvp3")
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=1372719206]
 unique_name_in_owner = true
+
+[node name="Shop" parent="UI" unique_id=875271754 instance=ExtResource("3_lquwl")]
 
 [node name="HUD" parent="UI" unique_id=490617409 instance=ExtResource("3_1bvp3")]

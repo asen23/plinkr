@@ -19,3 +19,11 @@ func _set_money(n: int) -> void:
     if n == _money: return
     _money = n
     money_changed.emit(_money)
+
+func can_afford(amount: int) -> bool:
+    return _money >= amount
+
+func try_spend(amount: int) -> bool:
+    if (amount < 0 || amount > money): return false
+    _set_money(money - amount)
+    return true
