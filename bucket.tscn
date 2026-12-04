@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dxc785aw4y5k4"]
+
+[ext_resource type="Script" uid="uid://m4xbkt027u53" path="res://bucket.gd" id="1_bgj3b"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7s1ua"]
+size = Vector2(42, 40)
+
+[node name="Bucket" type="Area2D" unique_id=2047772749]
+script = ExtResource("1_bgj3b")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=9853298]
+position = Vector2(22, 21)
+shape = SubResource("RectangleShape2D_7s1ua")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

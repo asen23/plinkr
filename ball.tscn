@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://by7mqdl8a73jh" path="res://ball.png" id="1_x8fbi"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_drxje"]
-radius = 16.124516
+radius = 8.062258
 
 [node name="Ball" type="RigidBody2D" unique_id=1043210303]
 contact_monitor = true
@@ -15,7 +15,7 @@ script = ExtResource("1_41u45")
 shape = SubResource("CircleShape2D_drxje")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1161516474]
-scale = Vector2(0.216, 0.216)
+scale = Vector2(0.108, 0.108)
 texture = ExtResource("1_x8fbi")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://cch7yrb6tyjgg" path="res://peg_default.png" id="1_y34qd"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_drxje"]
-radius = 16.03122
+radius = 8.0
 
 [node name="Peg" type="StaticBody2D" unique_id=1393600362]
 
@@ -11,5 +11,5 @@ radius = 16.03122
 shape = SubResource("CircleShape2D_drxje")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1408487404]
-scale = Vector2(0.457, 0.457)
+scale = Vector2(0.228, 0.228)
 texture = ExtResource("1_y34qd")

@@ -1,0 +1,127 @@
+[gd_scene format=3 uid="uid://6iqjduqqmheq"]
+
+[ext_resource type="PackedScene" uid="uid://s504qlsvq1rd" path="res://peg.tscn" id="2_vf5bc"]
+[ext_resource type="PackedScene" uid="uid://cune57gjrw0cl" path="res://spawner.tscn" id="3_mgc1s"]
+[ext_resource type="PackedScene" uid="uid://c05hqlntkbbpn" path="res://wall_v.tscn" id="4_vf5bc"]
+[ext_resource type="PackedScene" uid="uid://cslkj43thdpe7" path="res://wall_h.tscn" id="5_mgc1s"]
+[ext_resource type="PackedScene" uid="uid://dxc785aw4y5k4" path="res://bucket.tscn" id="5_vf5bc"]
+[ext_resource type="PackedScene" uid="uid://bqwwmposc0l6n" path="res://separator.tscn" id="6_mgc1s"]
+
+[node name="Board" type="Node2D" unique_id=748446042]
+
+[node name="Spawner" parent="." unique_id=177181216 instance=ExtResource("3_mgc1s")]
+position = Vector2(150, 20)
+
+[node name="Walls" type="Node2D" parent="." unique_id=1225007398]
+
+[node name="WallH" parent="Walls" unique_id=458794708 instance=ExtResource("5_mgc1s")]
+position = Vector2(8, 266)
+
+[node name="WallH2" parent="Walls" unique_id=1882355044 instance=ExtResource("5_mgc1s")]
+position = Vector2(292, 266)
+
+[node name="WallV" parent="Walls" unique_id=822235333 instance=ExtResource("4_vf5bc")]
+position = Vector2(150, 8)
+
+[node name="WallV2" parent="Walls" unique_id=1471789692 instance=ExtResource("4_vf5bc")]
+position = Vector2(150, 524)
+
+[node name="Pegs" type="Node2D" parent="." unique_id=1623638381]
+
+[node name="Peg" parent="Pegs" unique_id=1393600362 instance=ExtResource("2_vf5bc")]
+position = Vector2(50, 150)
+
+[node name="Peg2" parent="Pegs" unique_id=1999131545 instance=ExtResource("2_vf5bc")]
+position = Vector2(100, 150)
+
+[node name="Peg3" parent="Pegs" unique_id=1926135316 instance=ExtResource("2_vf5bc")]
+position = Vector2(150, 150)
+
+[node name="Peg4" parent="Pegs" unique_id=1424350727 instance=ExtResource("2_vf5bc")]
+position = Vector2(200, 150)
+
+[node name="Peg5" parent="Pegs" unique_id=69576741 instance=ExtResource("2_vf5bc")]
+position = Vector2(250, 150)
+
+[node name="Peg6" parent="Pegs" unique_id=2122255831 instance=ExtResource("2_vf5bc")]
+position = Vector2(50, 250)
+
+[node name="Peg7" parent="Pegs" unique_id=112308044 instance=ExtResource("2_vf5bc")]
+position = Vector2(100, 250)
+
+[node name="Peg8" parent="Pegs" unique_id=932844925 instance=ExtResource("2_vf5bc")]
+position = Vector2(150, 250)
+
+[node name="Peg9" parent="Pegs" unique_id=1835231721 instance=ExtResource("2_vf5bc")]
+position = Vector2(200, 250)
+
+[node name="Peg10" parent="Pegs" unique_id=1417367019 instance=ExtResource("2_vf5bc")]
+position = Vector2(250, 250)
+
+[node name="Peg11" parent="Pegs" unique_id=1276878855 instance=ExtResource("2_vf5bc")]
+position = Vector2(50, 350)
+
+[node name="Peg12" parent="Pegs" unique_id=742576974 instance=ExtResource("2_vf5bc")]
+position = Vector2(100, 350)
+
+[node name="Peg13" parent="Pegs" unique_id=83507637 instance=ExtResource("2_vf5bc")]
+position = Vector2(150, 350)
+
+[node name="Peg14" parent="Pegs" unique_id=1480099933 instance=ExtResource("2_vf5bc")]
+position = Vector2(200, 350)
+
+[node name="Peg15" parent="Pegs" unique_id=1859303396 instance=ExtResource("2_vf5bc")]
+position = Vector2(250, 350)
+
+[node name="Peg16" parent="Pegs" unique_id=395467796 instance=ExtResource("2_vf5bc")]
+position = Vector2(75, 200)
+
+[node name="Peg17" parent="Pegs" unique_id=1866114769 instance=ExtResource("2_vf5bc")]
+position = Vector2(125, 200)
+
+[node name="Peg18" parent="Pegs" unique_id=570244156 instance=ExtResource("2_vf5bc")]
+position = Vector2(175, 200)
+
+[node name="Peg19" parent="Pegs" unique_id=612015082 instance=ExtResource("2_vf5bc")]
+position = Vector2(225, 200)
+
+[node name="Peg20" parent="Pegs" unique_id=2035257175 instance=ExtResource("2_vf5bc")]
+position = Vector2(75, 300)
+
+[node name="Peg21" parent="Pegs" unique_id=1097436249 instance=ExtResource("2_vf5bc")]
+position = Vector2(125, 300)
+
+[node name="Peg22" parent="Pegs" unique_id=620969587 instance=ExtResource("2_vf5bc")]
+position = Vector2(175, 300)
+
+[node name="Peg23" parent="Pegs" unique_id=1548746172 instance=ExtResource("2_vf5bc")]
+position = Vector2(225, 300)
+
+[node name="Buckets" type="Node2D" parent="." unique_id=1369524049]
+
+[node name="Bucket" parent="Buckets" unique_id=1636520145 instance=ExtResource("5_vf5bc")]
+position = Vector2(16, 474)
+
+[node name="Separator" parent="Buckets" unique_id=604310440 instance=ExtResource("6_mgc1s")]
+position = Vector2(60, 452)
+
+[node name="Bucket2" parent="Buckets" unique_id=1698176295 instance=ExtResource("5_vf5bc")]
+position = Vector2(72, 474)
+
+[node name="Bucket3" parent="Buckets" unique_id=615033175 instance=ExtResource("5_vf5bc")]
+position = Vector2(128, 474)
+
+[node name="Bucket4" parent="Buckets" unique_id=1257830381 instance=ExtResource("5_vf5bc")]
+position = Vector2(184, 474)
+
+[node name="Bucket5" parent="Buckets" unique_id=1591386735 instance=ExtResource("5_vf5bc")]
+position = Vector2(240, 474)
+
+[node name="Separator2" parent="Buckets" unique_id=38010828 instance=ExtResource("6_mgc1s")]
+position = Vector2(116, 452)
+
+[node name="Separator3" parent="Buckets" unique_id=484511016 instance=ExtResource("6_mgc1s")]
+position = Vector2(172, 452)
+
+[node name="Separator4" parent="Buckets" unique_id=780852990 instance=ExtResource("6_mgc1s")]
+position = Vector2(228, 452)
