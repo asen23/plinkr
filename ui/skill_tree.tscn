@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://bwf61kxhsc7xp"]
+
+[ext_resource type="Script" uid="uid://bh7r1wu3seurx" path="res://ui/skill_tree.gd" id="1_3lm3h"]
+[ext_resource type="PackedScene" uid="uid://befvba6kcm160" path="res://ui/skill_node/metal_ball_skill_node.tscn" id="2_okadg"]
+[ext_resource type="PackedScene" uid="uid://k4q2ndyuca6n" path="res://ui/skill_node/plastic_ball_skill_node.tscn" id="3_gj3xx"]
+
+[node name="SkillTree" type="Control" unique_id=2076844187]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3lm3h")
+
+[node name="Lines" type="Node2D" parent="." unique_id=1198170831]
+
+[node name="Nodes" type="Control" parent="." unique_id=1410123453]
+anchors_preset = 0
+
+[node name="PlasticBallSkillNode" parent="Nodes" unique_id=397957920 instance=ExtResource("3_gj3xx")]
+layout_mode = 0
+offset_left = 27.000244
+offset_top = 123.0
+offset_right = 105.000244
+offset_bottom = 224.4
+text = "0"
+
+[node name="MetalBallSkillNode" parent="Nodes" unique_id=952411684 node_paths=PackedStringArray("prerequisites") instance=ExtResource("2_okadg")]
+layout_mode = 0
+offset_left = 337.00003
+offset_top = 181.0
+offset_right = 415.00003
+offset_bottom = 282.4
+text = "0"
+prerequisites = [NodePath("../PlasticBallSkillNode")]
+
+[node name="CloseButton" type="Button" parent="." unique_id=1772232242]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -25.0
+offset_top = -29.0
+offset_right = 25.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Close"

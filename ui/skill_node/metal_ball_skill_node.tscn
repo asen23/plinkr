@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://befvba6kcm160"]
+
+[ext_resource type="PackedScene" uid="uid://omuaue56a0h6" path="res://ui/skill_node/skill_node.tscn" id="1_gucxo"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gucxo"]
+load_path = "res://.godot/imported/ball.png-9a4ca347acb7532f6ae347744a6b04f7.ctex"
+
+[node name="MetalBallSkillNode" unique_id=397957920 instance=ExtResource("1_gucxo")]
+modulate = Color(0.75398374, 0.7539839, 0.7539837, 1)
+icon = SubResource("CompressedTexture2D_gucxo")
+skill_id = "metal_ball"
+skill_name = "Metal Ball"
+description = "Upgrade to metal ball"
+cost = 0

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://k4q2ndyuca6n"]
+
+[ext_resource type="PackedScene" uid="uid://omuaue56a0h6" path="res://ui/skill_node/skill_node.tscn" id="1_p4h1a"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_p4h1a"]
+load_path = "res://.godot/imported/ball.png-9a4ca347acb7532f6ae347744a6b04f7.ctex"
+
+[node name="PlasticBallSkillNode" unique_id=397957920 instance=ExtResource("1_p4h1a")]
+modulate = Color(1, 1, 0.6784314, 1)
+icon = SubResource("CompressedTexture2D_p4h1a")
+skill_id = "plastic_ball"
+skill_name = "Plastic Ball"
+description = "upgrade to plastic ball"
+cost = 0

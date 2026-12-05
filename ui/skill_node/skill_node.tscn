@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://omuaue56a0h6"]
+
+[ext_resource type="Script" uid="uid://baqaiukj8xp2o" path="res://ui/skill_node/skill_node.gd" id="1_senkp"]
+[ext_resource type="Texture2D" uid="uid://by7mqdl8a73jh" path="res://ball.png" id="2_senkp"]
+
+[node name="SkillNode" type="Button" unique_id=397957920]
+offset_right = 78.0
+offset_bottom = 101.399994
+scale = Vector2(1.1150345, 1.116102)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_type_variation = &"FlatButton"
+text = "100"
+icon = ExtResource("2_senkp")
+autowrap_trim_flags = 0
+icon_alignment = 1
+vertical_icon_alignment = 0
+expand_icon = true
+script = ExtResource("1_senkp")
