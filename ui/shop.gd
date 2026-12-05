@@ -1,6 +1,5 @@
 @tool
 extends Control
-signal closed
 
 @export var shop_item_scene: PackedScene = preload("res://ui/shop_item/shop_item.tscn")
 @export var items_to_sell: Array[ShopItemData] = []:
@@ -10,14 +9,12 @@ signal closed
 			_generate_shop()
 
 @onready var _container: Container = $Panel/ItemContainer
-@onready var _close_button: Button = $Panel/CloseButton
 
 func _ready() -> void:
 	if Engine.is_editor_hint():
 		_generate_shop()
 		return
 
-	_close_button.pressed.connect(_on_closed)
 	_generate_shop()
 
 func _generate_shop() -> void:
@@ -48,6 +45,3 @@ func _on_item_purchased(item: ShopItem) -> void:
 			print("Adding ", data.effect_value, " balls!")
 		ShopItemData.EffectType.SPAWN_PEG:
 			print("Spawning a peg!")
-
-func _on_closed() -> void:
-	closed.emit()

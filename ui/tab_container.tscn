@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bp30vm5sb14q2"]
+
+[ext_resource type="PackedScene" uid="uid://bebu2dse642tw" path="res://ui/shop.tscn" id="1_djrkj"]
+[ext_resource type="PackedScene" uid="uid://bwf61kxhsc7xp" path="res://ui/skill_tree.tscn" id="2_cyocp"]
+
+[node name="TabContainer" type="TabContainer" unique_id=415204840]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+current_tab = 1
+tab_0/title = "Shop"
+tab_1/title = "Skill Tree"
+
+[node name="ShopTab" type="TabBar" parent="." unique_id=2024649434]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 0
+metadata/_tab_name = "Shop"
+
+[node name="Shop" parent="ShopTab" unique_id=875271754 instance=ExtResource("1_djrkj")]
+layout_mode = 1
+offset_right = 0.0
+
+[node name="SkillTreeTab" type="TabBar" parent="." unique_id=2078171176]
+layout_mode = 2
+metadata/_tab_index = 1
+metadata/_tab_name = "Skill Tree"
+
+[node name="SkillTree" parent="SkillTreeTab" unique_id=2076844187 instance=ExtResource("2_cyocp")]
+layout_mode = 1

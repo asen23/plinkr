@@ -24,7 +24,6 @@ script = ExtResource("2_1slnd")
 metadata/_custom_type_script = "uid://bwm0x8chyuocm"
 
 [node name="Shop" type="Control" unique_id=875271754]
-process_mode = 2
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -55,37 +54,23 @@ offset_bottom = 404.0
 grow_horizontal = 2
 columns = 5
 
-[node name="@PanelContainer@45222" parent="Panel/ItemContainer" unique_id=1341530162 instance=ExtResource("6_67uj7")]
+[node name="ShopItem" parent="Panel/ItemContainer" unique_id=1341530162 instance=ExtResource("6_67uj7")]
 layout_mode = 2
 
-[node name="@PanelContainer@45223" parent="Panel/ItemContainer" unique_id=1586983360 instance=ExtResource("6_67uj7")]
+[node name="@PanelContainer@418856" parent="Panel/ItemContainer" unique_id=1387417511 instance=ExtResource("6_67uj7")]
 layout_mode = 2
 
-[node name="@PanelContainer@45224" parent="Panel/ItemContainer" unique_id=2037429464 instance=ExtResource("6_67uj7")]
+[node name="@PanelContainer@418857" parent="Panel/ItemContainer" unique_id=53640703 instance=ExtResource("6_67uj7")]
 layout_mode = 2
 
-[node name="@PanelContainer@45225" parent="Panel/ItemContainer" unique_id=721750547 instance=ExtResource("6_67uj7")]
+[node name="@PanelContainer@418858" parent="Panel/ItemContainer" unique_id=484118230 instance=ExtResource("6_67uj7")]
 layout_mode = 2
 
-[node name="@PanelContainer@45226" parent="Panel/ItemContainer" unique_id=1206111427 instance=ExtResource("6_67uj7")]
+[node name="@PanelContainer@418859" parent="Panel/ItemContainer" unique_id=1658083368 instance=ExtResource("6_67uj7")]
 layout_mode = 2
 
-[node name="@PanelContainer@45227" parent="Panel/ItemContainer" unique_id=549181563 instance=ExtResource("6_67uj7")]
+[node name="@PanelContainer@418860" parent="Panel/ItemContainer" unique_id=319515547 instance=ExtResource("6_67uj7")]
 layout_mode = 2
 
-[node name="@PanelContainer@45228" parent="Panel/ItemContainer" unique_id=2058872222 instance=ExtResource("6_67uj7")]
+[node name="@PanelContainer@418861" parent="Panel/ItemContainer" unique_id=1559624087 instance=ExtResource("6_67uj7")]
 layout_mode = 2
-
-[node name="CloseButton" type="Button" parent="Panel" unique_id=1149041731]
-layout_mode = 1
-anchors_preset = 7
-anchor_left = 0.5
-anchor_top = 1.0
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -25.0
-offset_top = -31.0
-offset_right = 25.0
-grow_horizontal = 2
-grow_vertical = 0
-text = "Close"

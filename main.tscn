@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://cvjj16qjbqw45" path="res://main.gd" id="1_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://c836bwfn4ablx" path="res://ui/hud.tscn" id="3_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://6iqjduqqmheq" path="res://board.tscn" id="3_h2yge"]
-[ext_resource type="PackedScene" uid="uid://bebu2dse642tw" path="res://ui/shop.tscn" id="3_lquwl"]
+[ext_resource type="PackedScene" uid="uid://bp30vm5sb14q2" path="res://ui/tab_container.tscn" id="4_1bvp3"]
 
 [node name="Node2D" type="Node2D" unique_id=748446042]
 script = ExtResource("1_1bvp3")
@@ -15,6 +15,5 @@ unique_name_in_owner = true
 
 [node name="HUD" parent="UI" unique_id=490617409 instance=ExtResource("3_1bvp3")]
 
-[node name="Shop" parent="UI" unique_id=875271754 instance=ExtResource("3_lquwl")]
+[node name="TabContainer" parent="UI" unique_id=415204840 instance=ExtResource("4_1bvp3")]
 offset_left = 300.0
-offset_right = 2.8225098

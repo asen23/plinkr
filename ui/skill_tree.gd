@@ -1,18 +1,15 @@
 @tool
 extends Control
 
-signal closed
 signal skill_purchased(skill_id: String)
 
 @onready var _nodes_container: Control = $Nodes
 @onready var _lines: Node2D = $Lines
-@onready var _close_btn: Button = $CloseButton
 
 func _ready() -> void:
     if Engine.is_editor_hint():
         set_process(true)
         return
-    _close_btn.pressed.connect(func(): closed.emit())
     GameState.money_changed.connect(_refresh_tree)
     _refresh_tree(GameState.money)
 
