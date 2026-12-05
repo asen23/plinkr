@@ -8,7 +8,7 @@ func _ready() -> void:
 	_shop.hide()
 
 	_hud.get_countdown().timeout.connect(_on_round_over)
-	_hud.start_countdown(15.0) # Start first round
+	_hud.start_countdown(0.0) # Start first round
 
 func _on_round_over() -> void:
 	get_tree().paused = true
@@ -18,7 +18,7 @@ func _on_round_over() -> void:
 
 	# Both menus are closed. Resume game.
 	get_tree().paused = false
-	_hud.start_countdown(15.0)
+	_hud.start_countdown(5.0)
 
 func _open_menu(menu: Control) -> void:
 	menu.show()

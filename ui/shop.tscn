@@ -1,7 +1,27 @@
 [gd_scene format=3 uid="uid://bebu2dse642tw"]
 
 [ext_resource type="Script" uid="uid://bfpbfcvsdx5j5" path="res://ui/shop.gd" id="1_foe6g"]
-[ext_resource type="PackedScene" uid="uid://2q7wr21uk2p1" path="res://ui/shop_item/extra_ball.tscn" id="2_2v8nf"]
+[ext_resource type="Script" uid="uid://bwm0x8chyuocm" path="res://ui/shop_item/shop_item_data.gd" id="2_1slnd"]
+[ext_resource type="Resource" uid="uid://crh3ubgy3rjn7" path="res://ui/shop_item/extra_ball.tres" id="3_e4u7y"]
+[ext_resource type="Resource" uid="uid://c8dluu8pe8o0m" path="res://ui/shop_item/extra_peg.tres" id="3_t603m"]
+[ext_resource type="Resource" uid="uid://4a3m4my7ujl8" path="res://ui/shop_item/more_time.tres" id="5_t603m"]
+[ext_resource type="PackedScene" uid="uid://dfss2yx1ytmre" path="res://ui/shop_item/shop_item.tscn" id="6_67uj7"]
+
+[sub_resource type="Resource" id="Resource_qxnrq"]
+script = ExtResource("2_1slnd")
+metadata/_custom_type_script = "uid://bwm0x8chyuocm"
+
+[sub_resource type="Resource" id="Resource_i5mka"]
+script = ExtResource("2_1slnd")
+metadata/_custom_type_script = "uid://bwm0x8chyuocm"
+
+[sub_resource type="Resource" id="Resource_tyvbe"]
+script = ExtResource("2_1slnd")
+metadata/_custom_type_script = "uid://bwm0x8chyuocm"
+
+[sub_resource type="Resource" id="Resource_tdjdk"]
+script = ExtResource("2_1slnd")
+metadata/_custom_type_script = "uid://bwm0x8chyuocm"
 
 [node name="Shop" type="Control" unique_id=875271754]
 process_mode = 2
@@ -9,23 +29,63 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = -297.177
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(0.99669826, 1)
 script = ExtResource("1_foe6g")
-items_to_sell = Array[PackedScene]([ExtResource("2_2v8nf")])
+items_to_sell = Array[ExtResource("2_1slnd")]([ExtResource("5_t603m"), ExtResource("3_e4u7y"), ExtResource("3_t603m"), SubResource("Resource_qxnrq"), SubResource("Resource_i5mka"), SubResource("Resource_tyvbe"), SubResource("Resource_tdjdk"), null, null, null])
 
 [node name="Panel" type="Panel" parent="." unique_id=735492713]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="ItemContainer" type="GridContainer" parent="Panel" unique_id=716919949]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -306.0
+offset_right = 306.0
+offset_bottom = 404.0
+grow_horizontal = 2
+columns = 5
+
+[node name="@PanelContainer@45222" parent="Panel/ItemContainer" unique_id=1341530162 instance=ExtResource("6_67uj7")]
+layout_mode = 2
+
+[node name="@PanelContainer@45223" parent="Panel/ItemContainer" unique_id=1586983360 instance=ExtResource("6_67uj7")]
+layout_mode = 2
+
+[node name="@PanelContainer@45224" parent="Panel/ItemContainer" unique_id=2037429464 instance=ExtResource("6_67uj7")]
+layout_mode = 2
+
+[node name="@PanelContainer@45225" parent="Panel/ItemContainer" unique_id=721750547 instance=ExtResource("6_67uj7")]
+layout_mode = 2
+
+[node name="@PanelContainer@45226" parent="Panel/ItemContainer" unique_id=1206111427 instance=ExtResource("6_67uj7")]
+layout_mode = 2
+
+[node name="@PanelContainer@45227" parent="Panel/ItemContainer" unique_id=549181563 instance=ExtResource("6_67uj7")]
+layout_mode = 2
+
+[node name="@PanelContainer@45228" parent="Panel/ItemContainer" unique_id=2058872222 instance=ExtResource("6_67uj7")]
+layout_mode = 2
 
 [node name="CloseButton" type="Button" parent="Panel" unique_id=1149041731]
-layout_mode = 0
-offset_right = 8.0
-offset_bottom = 8.0
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -25.0
+offset_top = -31.0
+offset_right = 25.0
+grow_horizontal = 2
+grow_vertical = 0
 text = "Close"

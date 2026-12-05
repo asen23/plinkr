@@ -1,7 +1,0 @@
-[gd_scene format=3 uid="uid://2q7wr21uk2p1"]
-
-[ext_resource type="PackedScene" uid="uid://dfss2yx1ytmre" path="res://ui/shop_item.tscn" id="1_umsod"]
-
-[node name="ShopItem" unique_id=1341530162 instance=ExtResource("1_umsod")]
-item_name = "Extra Ball"
-price = 0

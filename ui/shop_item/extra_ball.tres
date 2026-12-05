@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ShopItemData" format=3 uid="uid://crh3ubgy3rjn7"]
+
+[ext_resource type="Script" uid="uid://bwm0x8chyuocm" path="res://ui/shop_item/shop_item_data.gd" id="1_3uhca"]
+[ext_resource type="Texture2D" uid="uid://by7mqdl8a73jh" path="res://ball.png" id="1_wqrai"]
+
+[resource]
+script = ExtResource("1_3uhca")
+item_name = "Extra Ball"
+price = 0
+icon = ExtResource("1_wqrai")
+metadata/_custom_type_script = "uid://bwm0x8chyuocm"

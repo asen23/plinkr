@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ShopItemData" format=3 uid="uid://c8dluu8pe8o0m"]
+
+[ext_resource type="Texture2D" uid="uid://cch7yrb6tyjgg" path="res://peg_default.png" id="1_he4ec"]
+[ext_resource type="Script" uid="uid://bwm0x8chyuocm" path="res://ui/shop_item/shop_item_data.gd" id="2_mktbm"]
+
+[resource]
+script = ExtResource("2_mktbm")
+item_name = "Extra Peg"
+price = 0
+icon = ExtResource("1_he4ec")
+effect_type = 1
+metadata/_custom_type_script = "uid://bwm0x8chyuocm"
