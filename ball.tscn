@@ -3,10 +3,15 @@
 [ext_resource type="Script" uid="uid://cilgcldmot267" path="res://ball.gd" id="1_41u45"]
 [ext_resource type="Texture2D" uid="uid://by7mqdl8a73jh" path="res://ball.png" id="1_x8fbi"]
 
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_41u45"]
+friction = 0.1
+bounce = 0.5
+
 [sub_resource type="CircleShape2D" id="CircleShape2D_drxje"]
 radius = 8.062258
 
 [node name="Ball" type="RigidBody2D" unique_id=1043210303]
+physics_material_override = SubResource("PhysicsMaterial_41u45")
 contact_monitor = true
 max_contacts_reported = 1
 script = ExtResource("1_41u45")

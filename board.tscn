@@ -10,7 +10,7 @@
 [node name="Board" type="Node2D" unique_id=748446042]
 
 [node name="Spawner" parent="." unique_id=177181216 instance=ExtResource("3_mgc1s")]
-position = Vector2(150, 20)
+position = Vector2(16, 16)
 
 [node name="Walls" type="Node2D" parent="." unique_id=1225007398]
 

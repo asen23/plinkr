@@ -3,6 +3,35 @@
 [ext_resource type="Script" uid="uid://dyyveg1nfagq6" path="res://spawner.gd" id="1_yp5lu"]
 [ext_resource type="PackedScene" uid="uid://iv85gp1mo4s1" path="res://ball.tscn" id="2_ttk4a"]
 
-[node name="Spawner" type="Node2D" unique_id=177181216]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_drxje"]
+size = Vector2(268, 80)
+
+[sub_resource type="LabelSettings" id="LabelSettings_drxje"]
+font_size = 8
+
+[node name="Spawner" type="Area2D" unique_id=1992751453]
 script = ExtResource("1_yp5lu")
 ball_scene = ExtResource("2_ttk4a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=501546492]
+position = Vector2(134, 40)
+shape = SubResource("RectangleShape2D_drxje")
+
+[node name="Label" type="Label" parent="." unique_id=1603805094]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 123.0
+offset_top = 74.0
+offset_right = 144.0
+offset_bottom = 85.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "-limit-"
+label_settings = SubResource("LabelSettings_drxje")
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
