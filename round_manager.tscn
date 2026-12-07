@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://3ocm6bckwy0a"]
+
+[ext_resource type="Script" uid="uid://w1ktyffshau1" path="res://round_manager.gd" id="1_0vfnb"]
+
+[node name="RoundManager" type="Node2D" unique_id=1192545877]
+script = ExtResource("1_0vfnb")
+
+[node name="RoundTimer" type="Timer" parent="." unique_id=2018818897]
+one_shot = true

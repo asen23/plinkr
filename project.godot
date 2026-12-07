@@ -18,6 +18,7 @@ config/icon="uid://be1k73cb11fp8"
 [autoload]
 
 GameState="*uid://m48talhloj4q"
+Events="*uid://bncqrihi4f2n2"
 
 [display]
 

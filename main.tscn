@@ -4,11 +4,14 @@
 [ext_resource type="PackedScene" uid="uid://c836bwfn4ablx" path="res://ui/hud.tscn" id="3_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://6iqjduqqmheq" path="res://board.tscn" id="3_h2yge"]
 [ext_resource type="PackedScene" uid="uid://bp30vm5sb14q2" path="res://ui/tab_container.tscn" id="4_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://3ocm6bckwy0a" path="res://round_manager.tscn" id="5_lquwl"]
 
 [node name="Node2D" type="Node2D" unique_id=748446042]
 script = ExtResource("1_1bvp3")
 
 [node name="Board" parent="." unique_id=613919721 instance=ExtResource("3_h2yge")]
+
+[node name="RoundManager" parent="." unique_id=1192545877 instance=ExtResource("5_lquwl")]
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=1372719206]
 unique_name_in_owner = true

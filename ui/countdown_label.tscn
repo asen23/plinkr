@@ -28,7 +28,3 @@ text = "10"
 label_settings = SubResource("LabelSettings_prb1k")
 horizontal_alignment = 1
 vertical_alignment = 1
-
-[node name="CountdownTimer" type="Timer" parent="." unique_id=432318855]
-unique_name_in_owner = true
-one_shot = true
