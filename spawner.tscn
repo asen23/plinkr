@@ -6,8 +6,12 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_drxje"]
 size = Vector2(268, 80)
 
-[sub_resource type="LabelSettings" id="LabelSettings_drxje"]
-font_size = 8
+[sub_resource type="Gradient" id="Gradient_ttk4a"]
+offsets = PackedFloat32Array(1)
+colors = PackedColorArray(1, 1, 1, 0.27058825)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_drxje"]
+gradient = SubResource("Gradient_ttk4a")
 
 [node name="Spawner" type="Area2D" unique_id=1992751453]
 script = ExtResource("1_yp5lu")
@@ -17,20 +21,10 @@ ball_scene = ExtResource("2_ttk4a")
 position = Vector2(134, 40)
 shape = SubResource("RectangleShape2D_drxje")
 
-[node name="Label" type="Label" parent="." unique_id=1603805094]
-anchors_preset = 7
-anchor_left = 0.5
-anchor_top = 1.0
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = 123.0
-offset_top = 74.0
-offset_right = 144.0
-offset_bottom = 85.0
-grow_horizontal = 2
-grow_vertical = 0
-text = "-limit-"
-label_settings = SubResource("LabelSettings_drxje")
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=390515678]
+position = Vector2(134, 40)
+scale = Vector2(4.1875, 1.25)
+texture = SubResource("GradientTexture2D_drxje")
 
 [connection signal="input_event" from="." to="." method="_on_input_event"]
 [connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
