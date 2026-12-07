@@ -42,6 +42,6 @@ func _on_item_purchased(item: ShopItem) -> void:
 
 	match data.effect_type:
 		ShopItemData.EffectType.ADD_BALL:
-			print("Adding ", data.effect_value, " balls!")
+			GameState.add_max_ball(data.effect_value)
 		ShopItemData.EffectType.SPAWN_PEG:
 			print("Spawning a peg!")

@@ -9,21 +9,28 @@ var is_pressing: bool = false
 var cur_mouse_pos: Vector2 = Vector2(0, 0)
 var last_call_time: int = 0
 
+var balls_remaining: int = 0
+var _max_balls: int = 0
+var _enabled: bool = false
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass
-
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if is_pressing:
 		spawn_ball()
-	
+
 func spawn_ball() -> void:
+	if balls_remaining <= 0:
+		return
 	var cur_time = Time.get_ticks_msec()
 	if cur_time - last_call_time < cooldown_ms:
 		return
 	last_call_time = cur_time
+	balls_remaining -= 1
+	Events.balls_changed.emit(balls_remaining)
 	var ball := ball_scene.instantiate() as RigidBody2D
 	ball.position = cur_mouse_pos
 	var half_spread: float = deg_to_rad(spread_degrees / 2.0)
@@ -48,3 +55,14 @@ func _on_mouse_exited() -> void:
 func _on_mouse_entered() -> void:
 	if Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
 		is_pressing = true
+
+
+func start_round(max_balls: int) -> void:
+	_max_balls = max_balls
+	balls_remaining = max_balls
+	_enabled = true
+	Events.balls_changed.emit(balls_remaining)
+
+func end_round() -> void:
+	_enabled = false
+	is_pressing = false

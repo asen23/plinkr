@@ -6,7 +6,6 @@ class_name ShopItemData
 @export var icon: Texture2D
 @export_multiline var description: String = ""
 
-# Instead of metadata, define the effect directly with a typed enum.
 enum EffectType { ADD_BALL, SPAWN_PEG, SPEED_BOOST }
 @export var effect_type: EffectType = EffectType.ADD_BALL
 

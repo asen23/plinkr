@@ -10,6 +10,8 @@ var current_round: int = 0
 func _ready() -> void:
 	round_timer.one_shot = true
 	round_timer.timeout.connect(end_current_round)
+
+func begin() -> void:
 	start_next_round()
 
 

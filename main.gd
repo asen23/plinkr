@@ -1,4 +1,6 @@
-extends Node2D
+extends Node
+
+@onready var round_manager: Node = $RoundManager
 
 func _ready() -> void:
-	pass
+	round_manager.begin()

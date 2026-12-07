@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://6iqjduqqmheq"]
 
+[ext_resource type="Script" uid="uid://colgqmkqmpxf1" path="res://board.gd" id="1_tngv2"]
 [ext_resource type="PackedScene" uid="uid://s504qlsvq1rd" path="res://peg.tscn" id="2_vf5bc"]
 [ext_resource type="PackedScene" uid="uid://cune57gjrw0cl" path="res://spawner.tscn" id="3_mgc1s"]
 [ext_resource type="PackedScene" uid="uid://c05hqlntkbbpn" path="res://wall_v.tscn" id="4_vf5bc"]
@@ -9,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://dl81srechbon8" path="res://peg_2x.tscn" id="7_rq8yp"]
 
 [node name="Board" type="Node2D" unique_id=748446042]
+script = ExtResource("1_tngv2")
 
 [node name="Spawner" parent="." unique_id=177181216 instance=ExtResource("3_mgc1s")]
 position = Vector2(16, 16)

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://c6cri5kp81ke5"]
+
+[ext_resource type="Script" uid="uid://brbakn8x2gj8v" path="res://ui/ball_counter.gd" id="1_yo6sq"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_prb1k"]
+
+[node name="BallCounter" type="Control" unique_id=543285276]
+layout_mode = 3
+anchors_preset = 0
+mouse_filter = 2
+script = ExtResource("1_yo6sq")
+
+[node name="CountLabel" type="Label" parent="." unique_id=1113593391]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 20.0
+offset_bottom = 21.0
+text = "50"
+label_settings = SubResource("LabelSettings_prb1k")
+horizontal_alignment = 1
+vertical_alignment = 1
