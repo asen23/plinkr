@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dl81srechbon8"]
+
+[ext_resource type="Script" uid="uid://bpjt1lg4yp6mn" path="res://peg_2x.gd" id="1_pqtnb"]
+[ext_resource type="Texture2D" uid="uid://1hs2ld4xil75" path="res://peg_2x.png" id="1_s4qpk"]
+[ext_resource type="PackedScene" uid="uid://iv85gp1mo4s1" path="res://ball.tscn" id="2_4y4uv"]
+[ext_resource type="Texture2D" uid="uid://xnhwwmxhy6xv" path="res://number_2.png" id="2_pqtnb"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_drxje"]
+radius = 8.0
+
+[node name="Peg2x" type="StaticBody2D" unique_id=1393600362]
+script = ExtResource("1_pqtnb")
+ball_scene = ExtResource("2_4y4uv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=232697723]
+shape = SubResource("CircleShape2D_drxje")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1408487404]
+scale = Vector2(0.10810811, 0.10810811)
+texture = ExtResource("1_s4qpk")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D" unique_id=1279291844]
+scale = Vector2(0.90243906, 0.99107146)
+texture = ExtResource("2_pqtnb")

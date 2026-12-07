@@ -26,10 +26,10 @@ func spawn_ball() -> void:
 	last_call_time = cur_time
 	var ball := ball_scene.instantiate() as RigidBody2D
 	ball.position = cur_mouse_pos
-	#var half_spread: float = deg_to_rad(spread_degrees / 2.0)
-	#var random_angle: float = randf_range(-half_spread, half_spread)
-	#var drop_direction: Vector2 = Vector2.DOWN.rotated(random_angle)
-	#ball.linear_velocity = drop_direction * drop_speed
+	var half_spread: float = deg_to_rad(spread_degrees / 2.0)
+	var random_angle: float = randf_range(-half_spread, half_spread)
+	var drop_direction: Vector2 = Vector2.DOWN.rotated(random_angle)
+	ball.linear_velocity = drop_direction * drop_speed
 	add_child(ball)
 
 

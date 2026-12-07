@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cslkj43thdpe7" path="res://wall_h.tscn" id="5_mgc1s"]
 [ext_resource type="PackedScene" uid="uid://dxc785aw4y5k4" path="res://bucket.tscn" id="5_vf5bc"]
 [ext_resource type="PackedScene" uid="uid://bqwwmposc0l6n" path="res://separator.tscn" id="6_mgc1s"]
+[ext_resource type="PackedScene" uid="uid://dl81srechbon8" path="res://peg_2x.tscn" id="7_rq8yp"]
 
 [node name="Board" type="Node2D" unique_id=748446042]
 
@@ -33,9 +34,6 @@ position = Vector2(50, 150)
 
 [node name="Peg2" parent="Pegs" unique_id=1999131545 instance=ExtResource("2_vf5bc")]
 position = Vector2(100, 150)
-
-[node name="Peg3" parent="Pegs" unique_id=1926135316 instance=ExtResource("2_vf5bc")]
-position = Vector2(150, 150)
 
 [node name="Peg4" parent="Pegs" unique_id=1424350727 instance=ExtResource("2_vf5bc")]
 position = Vector2(200, 150)
@@ -125,3 +123,6 @@ position = Vector2(172, 452)
 
 [node name="Separator4" parent="Buckets" unique_id=780852990 instance=ExtResource("6_mgc1s")]
 position = Vector2(228, 452)
+
+[node name="Peg2x" parent="." unique_id=143592780 instance=ExtResource("7_rq8yp")]
+position = Vector2(150, 150)

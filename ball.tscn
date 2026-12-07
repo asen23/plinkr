@@ -13,7 +13,7 @@ radius = 8.062258
 [node name="Ball" type="RigidBody2D" unique_id=1043210303]
 physics_material_override = SubResource("PhysicsMaterial_41u45")
 contact_monitor = true
-max_contacts_reported = 1
+max_contacts_reported = 4
 script = ExtResource("1_41u45")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1843969564]
